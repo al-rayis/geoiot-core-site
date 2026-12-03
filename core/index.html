@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GeoIoT Core Ontology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/ontology/style.css?v=20260401" />
+</head>
+<body class="tr-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="tr-layout single">
+    <main id="main-content" class="tr-main">
+      <header class="tr-header">
+        <div class="tr-titleblock">
+          <h1><span class="geo">Geo</span><span class="iot">IoT</span> Core Ontology</h1>
+          <p class="tr-subtitle">Published namespace: https://www.geoiot.org/core#</p>
+          <dl class="tr-meta">
+            <dt>Total terms:</dt><dd>50</dd>
+            <dt>Published at:</dt><dd><a href="/core/">/core/</a></dd>
+            <dt>JSON index:</dt><dd><a href="/core/terms.json">/core/terms.json</a></dd>
+            <dt>Turtle source:</dt><dd><a href="/core/core.ttl">/core/core.ttl</a></dd>
+          </dl>
+        </div>
+      </header>
+
+      <section class="tr-section">
+        <h2>Term Index</h2>
+        <div class="search-row">
+          <label for="term-search">Find a term</label>
+          <input id="term-search" type="search" placeholder="Search by label, URI, or description..." />
+          <p id="results">Showing all 50 terms</p>
+        </div>
+      </section>
+
+      
+        <section id="class" class="tr-section" data-group>
+          <h2>Class</h2>
+          <div class="term-list">
+            
+              <article id="Asset" class="term-row" data-term>
+                <h3><a href="/core/Asset/">Asset</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A real-world operational entity that is observed, managed, or monitored. Aligned with sosa:FeatureOfInterest.</p>
+              </article>
+            
+              <article id="Building" class="term-row" data-term>
+                <h3><a href="/core/Building/">Building</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A built structure within a site. Aligned with bot:Building.</p>
+              </article>
+            
+              <article id="CanonicalIdentity" class="term-row" data-term>
+                <h3><a href="/core/CanonicalIdentity/">Canonical Identity</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A canonical identity record used to reconcile heterogeneous source identifiers referring to the same real-world entity across GIS, BIM, facilities, and IoT systems. Central to CQ3.</p>
+              </article>
+            
+              <article id="IoTDevice" class="term-row" data-term>
+                <h3><a href="/core/IoTDevice/">IoT Device</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A sensing or telemetry-capable device. giot:IoTDevice is intentionally a thin convenience alias aligned with saref:Device and sosa:Sensor (paper §5.1). It is NOT claimed as a novelty contribution of GeoIoT-Core; its purpose is to make SAREF- and SOSA-modelled devices addressable through a single local identifier for the bridge-level properties defined in this ontology.</p>
+              </article>
+            
+              <article id="ObservationStream" class="term-row" data-term>
+                <h3><a href="/core/ObservationStream/">Observation Stream</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A persistent named stream of observations associated with a device, an
+        observable property, and optionally an asset or spatial context. This is
+        the main stream-level integration unit in GeoIoT-Core and the attachment
+        point for stream-level provenance (PROV-O) and quality (DQV) metadata.</p>
+              </article>
+            
+              <article id="PhysicalAsset" class="term-row" data-term>
+                <h3><a href="/core/PhysicalAsset/">Physical Asset</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A tangible asset such as equipment, infrastructure, or built fabric.</p>
+              </article>
+            
+              <article id="QualityAnnotation" class="term-row" data-term>
+                <h3><a href="/core/QualityAnnotation/">Quality Annotation</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A quality annotation attached at stream level, aligned with dqv:QualityAnnotation. GeoIoT-Core attaches DQV at the stream rather than the observation level; see paper §8 on the stream-level granularity tradeoff.</p>
+              </article>
+            
+              <article id="Site" class="term-row" data-term>
+                <h3><a href="/core/Site/">Site</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A top-level geospatial site such as a campus, estate, district, or industrial facility. Aligned with bot:Site.</p>
+              </article>
+            
+              <article id="SourceIdentifier" class="term-row" data-term>
+                <h3><a href="/core/SourceIdentifier/">Source Identifier</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A source-specific identifier originating from a GIS, BIM, facilities, or IoT system and attached to a canonical identity.</p>
+              </article>
+            
+              <article id="SourceSystem" class="term-row" data-term>
+                <h3><a href="/core/SourceSystem/">Source System</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">An external system that issues identifiers or provides stream data. Aligned with prov:SoftwareAgent so that stream- and identifier-level provenance can be expressed natively.</p>
+              </article>
+            
+              <article id="SpatialEntity" class="term-row" data-term>
+                <h3><a href="/core/SpatialEntity/">Spatial Entity</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A geospatially grounded entity that can carry GeoSPARQL geometry and topology. Top-level spatial anchor for sites, buildings, and zones in GeoIoT-Core.</p>
+              </article>
+            
+              <article id="StatusRecord" class="term-row" data-term>
+                <h3><a href="/core/StatusRecord/">Status Record</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A time-indexed record of an observation stream&#x27;s operational status, enabling stream status to be tracked over time rather than held as a single snapshot. Each record carries a status value from giot:StreamStatusScheme and an interval (statusSince, optionally statusUntil). Added in v1.2; extends CQ8 from a snapshot query to a history query.</p>
+              </article>
+            
+              <article id="VirtualAsset" class="term-row" data-term>
+                <h3><a href="/core/VirtualAsset/">Virtual Asset</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A software-defined, remote, or modeled asset such as an API source, digital proxy, estimated entity, or a virtual shadow of a physical asset. Used together with giot:shadows to support CQ7.</p>
+              </article>
+            
+              <article id="Zone" class="term-row" data-term>
+                <h3><a href="/core/Zone/">Zone</a></h3>
+                <p class="term-type">Class</p>
+                <p class="term-comment">A functional or operational spatial subdivision such as a floor, room, hazard zone, or service area. Aligned with bot:Space.</p>
+              </article>
+            
+          </div>
+        </section>
+      
+        <section id="object-property" class="tr-section" data-group>
+          <h2>Object Property</h2>
+          <div class="term-list">
+            
+              <article id="derivedFromStream" class="term-row" data-term>
+                <h3><a href="/core/derivedFromStream/">derived from stream</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a stream to an upstream stream from which it was derived. Aligned with prov:wasDerivedFrom. Supports CQ4.</p>
+              </article>
+            
+              <article id="forObservableProperty" class="term-row" data-term>
+                <h3><a href="/core/forObservableProperty/">for observable property</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Associates a stream with the sosa:ObservableProperty it carries. Supports the CQ2 path from asset via device and stream to observable property.</p>
+              </article>
+            
+              <article id="generatedByActivity" class="term-row" data-term>
+                <h3><a href="/core/generatedByActivity/">generated by activity</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">A stream-level provenance shortcut aligned with prov:wasGeneratedBy. Supports CQ4.</p>
+              </article>
+            
+              <article id="hasCanonicalIdentity" class="term-row" data-term>
+                <h3><a href="/core/hasCanonicalIdentity/">has canonical identity</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Associates an entity with the canonical identity used for cross-system reconciliation. DESIGN NOTE (paper §5.1): intentionally cross-cutting and left without a narrow rdfs:domain, because spatial entities, assets, devices, and streams can all carry a canonical identity. Range is fixed to giot:CanonicalIdentity.</p>
+              </article>
+            
+              <article id="hasGeometry" class="term-row" data-term>
+                <h3><a href="/core/hasGeometry/">has geometry</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a spatial entity to its GeoSPARQL geometry.</p>
+              </article>
+            
+              <article id="hasObservation" class="term-row" data-term>
+                <h3><a href="/core/hasObservation/">has observation</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links an observation stream to the individual sosa:Observation instances carried by that stream.</p>
+              </article>
+            
+              <article id="hasObservationStream" class="term-row" data-term>
+                <h3><a href="/core/hasObservationStream/">has observation stream</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a device to a persistent observation stream. Together with giot:isMonitoredBy and giot:streamAboutAsset this closes the asset-device-stream path required by CQ2.</p>
+              </article>
+            
+              <article id="hasQualityAnnotation" class="term-row" data-term>
+                <h3><a href="/core/hasQualityAnnotation/">has quality annotation</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Attaches a DQV-compatible quality annotation to an observation stream. GeoIoT-Core attaches quality at stream level by design; see paper §8.</p>
+              </article>
+            
+              <article id="hasSourceIdentifier" class="term-row" data-term>
+                <h3><a href="/core/hasSourceIdentifier/">has source identifier</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Associates a canonical identity with one of its source-specific identifiers. Central to CQ3.</p>
+              </article>
+            
+              <article id="hasStatusRecord" class="term-row" data-term>
+                <h3><a href="/core/hasStatusRecord/">has status record</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links an observation stream to one of its time-indexed status records. Added in v1.2.</p>
+              </article>
+            
+              <article id="hasStatusValue" class="term-row" data-term>
+                <h3><a href="/core/hasStatusValue/">has status value</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">The controlled status value of a status record, drawn from giot:StreamStatusScheme. Added in v1.2.</p>
+              </article>
+            
+              <article id="hasUnit" class="term-row" data-term>
+                <h3><a href="/core/hasUnit/">has unit</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Associates an observation stream with the QUDT unit its values are expressed in. Soft alignment to QUDT (no import): values are expected from the QUDT unit vocabulary (http://qudt.org/vocab/unit/). Added in v1.2 to carry unit semantics (thesis Gap 2) at the core level, enabling unit-coherence checks before cross-stream comparison.</p>
+              </article>
+            
+              <article id="identifiedInSystem" class="term-row" data-term>
+                <h3><a href="/core/identifiedInSystem/">identified in system</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a source identifier to the system that issued or owns it.</p>
+              </article>
+            
+              <article id="isAdjacentTo" class="term-row" data-term>
+                <h3><a href="/core/isAdjacentTo/">is adjacent to</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Expresses spatial adjacency between two spatial entities. Supports CQ6 (hazard-zone adjacency queries).</p>
+              </article>
+            
+              <article id="isLocatedIn" class="term-row" data-term>
+                <h3><a href="/core/isLocatedIn/">is located in</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Locates an entity within a broader spatial entity. DESIGN NOTE (paper §5.1): this property is intentionally declared without a narrow rdfs:domain because assets, devices, AND observation streams can all be located, and forcing a single domain would defeat the cross-cutting bridge role of GeoIoT-Core. Range is restricted to giot:SpatialEntity.</p>
+              </article>
+            
+              <article id="isMonitoredBy" class="term-row" data-term>
+                <h3><a href="/core/isMonitoredBy/">is monitored by</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links an asset to the device that monitors it. Core bridge property for CQ2 and CQ6.</p>
+              </article>
+            
+              <article id="isShadowedBy" class="term-row" data-term>
+                <h3><a href="/core/isShadowedBy/">is shadowed by</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Inverse of giot:shadows; links a physical asset to the virtual asset that shadows it.</p>
+              </article>
+            
+              <article id="monitorsAsset" class="term-row" data-term>
+                <h3><a href="/core/monitorsAsset/">monitors asset</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Inverse of giot:isMonitoredBy.</p>
+              </article>
+            
+              <article id="observationInStream" class="term-row" data-term>
+                <h3><a href="/core/observationInStream/">observation in stream</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Inverse of giot:hasObservation.</p>
+              </article>
+            
+              <article id="observesProperty" class="term-row" data-term>
+                <h3><a href="/core/observesProperty/">observes property</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">A device-level observable-property relation aligned with sosa:observes.</p>
+              </article>
+            
+              <article id="providedBySystem" class="term-row" data-term>
+                <h3><a href="/core/providedBySystem/">provided by system</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a source identifier or an observation stream to the source system that provided it. Deliberately declared without a narrow rdfs:domain because both identifiers and streams may carry this relation.</p>
+              </article>
+            
+              <article id="shadows" class="term-row" data-term>
+                <h3><a href="/core/shadows/">shadows</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Links a virtual asset to the physical asset it shadows (acts as a digital proxy, twin, or modeled counterpart for). Introduced in v1.1 to make CQ7 natively answerable: &#x27;which virtual assets shadow physical assets in the same building, and which observation streams are attached to each side of the pair&#x27;.</p>
+              </article>
+            
+              <article id="streamAboutAsset" class="term-row" data-term>
+                <h3><a href="/core/streamAboutAsset/">stream about asset</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Associates a stream with the asset whose behaviour it captures. Allows a stream to be linked to an asset even when the device-asset relation is indirect.</p>
+              </article>
+            
+              <article id="streamProvidedBy" class="term-row" data-term>
+                <h3><a href="/core/streamProvidedBy/">stream provided by</a></h3>
+                <p class="term-type">Object Property</p>
+                <p class="term-comment">Inverse of giot:hasObservationStream.</p>
+              </article>
+            
+          </div>
+        </section>
+      
+        <section id="datatype-property" class="tr-section" data-group>
+          <h2>Datatype Property</h2>
+          <div class="term-list">
+            
+              <article id="canonicalIdValue" class="term-row" data-term>
+                <h3><a href="/core/canonicalIdValue/">canonical ID value</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The canonical identifier string assigned to the reconciled entity.</p>
+              </article>
+            
+              <article id="identifierScheme" class="term-row" data-term>
+                <h3><a href="/core/identifierScheme/">identifier scheme</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The identifier scheme or field name used by the source system.</p>
+              </article>
+            
+              <article id="identifierValue" class="term-row" data-term>
+                <h3><a href="/core/identifierValue/">identifier value</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The literal identifier value used in a source system.</p>
+              </article>
+            
+              <article id="qualityScore" class="term-row" data-term>
+                <h3><a href="/core/qualityScore/">quality score</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">A compact numeric quality score for a stream-level quality annotation. Supports the CQ5 threshold filter.</p>
+              </article>
+            
+              <article id="statusSince" class="term-row" data-term>
+                <h3><a href="/core/statusSince/">status since</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The instant from which this status record applies. Added in v1.2.</p>
+              </article>
+            
+              <article id="statusUntil" class="term-row" data-term>
+                <h3><a href="/core/statusUntil/">status until</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The instant until which this status record applied; absent for the current record. Added in v1.2.</p>
+              </article>
+            
+              <article id="streamStatus" class="term-row" data-term>
+                <h3><a href="/core/streamStatus/">stream status</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">Current-status convenience snapshot for a stream. Values SHOULD correspond to concepts in giot:StreamStatusScheme (active, stale, offline). For status tracking over time use giot:StatusRecord (v1.2). Supports CQ8.</p>
+              </article>
+            
+              <article id="updateFrequency" class="term-row" data-term>
+                <h3><a href="/core/updateFrequency/">update frequency</a></h3>
+                <p class="term-type">Datatype Property</p>
+                <p class="term-comment">The nominal update frequency of an observation stream. Supports CQ8 (stream freshness filter).</p>
+              </article>
+            
+          </div>
+        </section>
+      
+        <section id="resource" class="tr-section" data-group>
+          <h2>Resource</h2>
+          <div class="term-list">
+            
+              <article id="ActiveStatus" class="term-row" data-term>
+                <h3><a href="/core/ActiveStatus/">active</a></h3>
+                <p class="term-type">Resource</p>
+                <p class="term-comment">No description available.</p>
+              </article>
+            
+              <article id="OfflineStatus" class="term-row" data-term>
+                <h3><a href="/core/OfflineStatus/">offline</a></h3>
+                <p class="term-type">Resource</p>
+                <p class="term-comment">No description available.</p>
+              </article>
+            
+              <article id="StaleStatus" class="term-row" data-term>
+                <h3><a href="/core/StaleStatus/">stale</a></h3>
+                <p class="term-type">Resource</p>
+                <p class="term-comment">No description available.</p>
+              </article>
+            
+              <article id="StreamStatusScheme" class="term-row" data-term>
+                <h3><a href="/core/StreamStatusScheme/">Stream Status Scheme</a></h3>
+                <p class="term-type">Resource</p>
+                <p class="term-comment">Controlled vocabulary for observation-stream operational status. Added in v1.2 to replace free-string status values.</p>
+              </article>
+            
+          </div>
+        </section>
+      
+
+      <footer class="tr-footer">
+        <span><span class="geo">Geo</span><span class="iot">IoT</span> Core Ontology</span>
+        <span><a href="/core/terms.json">JSON</a> · <a href="/core/core.ttl">Turtle</a></span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const input = document.getElementById("term-search");
+      const cards = Array.from(document.querySelectorAll("[data-term]"));
+      const groups = Array.from(document.querySelectorAll("[data-group]"));
+      const results = document.getElementById("results");
+      const total = cards.length;
+
+      input.addEventListener("input", function () {
+        const q = input.value.trim().toLowerCase();
+        let visible = 0;
+
+        cards.forEach(function (card) {
+          const text = card.textContent.toLowerCase();
+          const show = !q || text.includes(q);
+          card.style.display = show ? "" : "none";
+          if (show) visible += 1;
+        });
+
+        groups.forEach(function (group) {
+          const anyVisible = group.querySelector("[data-term]:not([style*='display: none'])");
+          group.style.display = anyVisible ? "" : "none";
+        });
+
+        results.textContent = q
+          ? "Showing " + visible + " of " + total + " terms"
+          : "Showing all " + total + " terms";
+      });
+    })();
+  </script>
+</body>
+</html>
